@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mission 26 | For Mimi ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+	<!-- Warp Screen -->
+
+	<div id="warpScreen" class="hidden">
+
+    <div id="warpStars"></div>
+
+    <div id="warpFlash"></div>
+	
+	<div id="warpStatus">Initializing FTL Drive...</div>
+
+</div>
+
+    <!-- Galaxy Background -->
+    <canvas id="stars"></canvas>
+
+    <div class="nebula"></div>
+
+    <div class="overlay"></div>
+	
+	<div id="particleContainer"></div>
+
+    <!-- Mission HUD -->
+
+    <div id="hud" class="hidden">
+
+    <div class="hudTitle">
+        MISSION 26
+    </div>
+
+    <div class="hudLine">
+        Commander
+        <span>Vash</span>
+    </div>
+
+    <div class="hudLine">
+        Recipient
+        <span>Mimi</span>
+    </div>
+
+    <div class="hudLine">
+        Progress
+        <span><span id="starCount">0</span>/26</span>
+    </div>
+
+    <div id="progressBar">
+
+        <div id="progressFill"></div>
+
+    </div>
+
+    <div id="currentObjective">
+
+        Find another star...
+
+    </div>
+
+</div>
+
+    <!-- Landing Screen -->
+
+    <section id="landing" class="hero">
+
+        <p class="status">
+
+            INCOMING TRANSMISSION
+
+        </p>
+
+        <h1>
+
+            Mission 26
+
+        </h1>
+
+        <p class="subtitle">
+
+            Recipient
+
+            <br>
+
+            Simone "Mimi"
+
+            <br><br>
+
+            Today the universe has a mission...
+
+        </p>
+
+        <button id="startBtn">
+
+            Begin Mission
+
+        </button>
+
+    </section>
+
+    <!-- Intro -->
+
+    <section id="intro" class="intro hidden">
+
+        <div class="terminal">
+
+            <h2 id="introText"></h2>
+
+        </div>
+
+    </section>
+
+    <!-- Game Area -->
+
+    <section id="game" class="hidden">
+
+        <div id="starContainer"></div>
+
+    </section>
+
+    <!-- Reward Popup -->
+	
+	<div id="transmission" class="hidden">
+
+    <div class="transmissionPanel">
+
+        <div id="signalTitle">
+            UNKNOWN SIGNAL DETECTED
+        </div>
+
+        <div id="decryptText"></div>
+
+        <img
+            id="signalImage"
+            src=""
+            alt="Transmission"
+        >
+
+        <div id="signalMessage"></div>
+
+        <button id="closeTransmission">
+
+            Continue Mission
+
+        </button>
+
+    </div>
+
+</div>
+
+<div id="finalSequence" class="hidden">
+
+    <div class="terminal">
+
+        <pre id="terminalText"></pre>
+
+        <button id="continueFinal" class="hidden">
+            Continue
+        </button>
+
+    </div>
+
+</div>
+
+<div id="letterScreen" class="hidden">
+
+    <div class="letterContainer">
+
+        <h1>To Mimi ❤️</h1>
+
+        <div id="letterContent"></div>
+
+        <div class="letterPhotos">
+
+            <img
+                id="letterPhoto1"
+                src="images/photo1.jpeg"
+                class="hidden"
+            >
+
+            <img
+                id="letterPhoto2"
+                src="images/photo2.jpeg"
+                class="hidden"
+            >
+
+        </div>
+
+        <button id="finishMission" class="hidden">
+
+            Complete Mission
+
+        </button>
+
+    </div>
+
+</div>
+
+    <div id="rewardModal" class="modal hidden">
+
+        <div class="modalCard">
+
+            <h2 id="rewardTitle"></h2>
+
+            <img id="rewardImage">
+
+            <p id="rewardText"></p>
+
+            <button id="continueBtn">
+
+                Continue Mission
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Slideshow -->
+
+    <section id="slideshow" class="hidden">
+
+        <img id="slideImage">
+
+        <div id="slideCaption"></div>
+
+    </section>
+
+    <!-- Final Letter -->
+
+    <section id="letterScreen" class="hidden">
+
+        <div class="letter">
+
+            <h1>
+
+                Mission Complete
+
+            </h1>
+
+            <div id="letterText"></div>
+
+        </div>
+
+    </section>
+
+    <!-- Finale -->
+
+    <section id="finale" class="hidden">
+
+        <h1>
+
+            Happy 26th Birthday
+
+        </h1>
+
+        <h2>
+
+            Mimi ❤️
+
+        </h2>
+
+        <p>
+
+            Love,
+
+            <br>
+
+            Vash
+
+        </p>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
